@@ -1,0 +1,19 @@
+# Datum: 2026-12-10
+# Herkomst: historiescan AX42 10-12; TRECHTER-beoordeling.
+# Elke regel is een vals-positief; de reden staat direct erboven.
+# Alleen exacte historische fingerprints; geen waarden of brede uitsluitingen.
+
+# WHOOP-paginatiecursor next_token in testfixture
+4dda03e627819cbc1c5e0c81bbe80ca7eeadbdb3:tests/fixtures/activity_recovery.json:generic-api-key:20
+# WHOOP-paginatiecursor next_token in testfixture
+4dda03e627819cbc1c5e0c81bbe80ca7eeadbdb3:tests/fixtures/recovery_v2.json:generic-api-key:20
+# WHOOP-paginatiecursor next_token in testfixture
+4dda03e627819cbc1c5e0c81bbe80ca7eeadbdb3:tests/fixtures/activity_sleep.json:generic-api-key:109
+# testconstante SECRET: 64 hex met herhalend patroon, geen echte sleutel
+0d84771db2ba72ec0cb01c48a8019b47f5fe06e4:tests/whoop/oauth_provider.test.ts:generic-api-key:5
+# testconstante TOKEN: 64 hex met herhalend patroon, geen echte sleutel
+ee72564959f129bcff94d907fef2f0262dc609f9:tests/whoop/http_auth.test.ts:generic-api-key:9
+# documentatievoorbeeld auth-service: ingekorte Token met '...'
+ee72564959f129bcff94d907fef2f0262dc609f9:WHOOP_API_ENDPOINTS.md:generic-api-key:460
+# documentatievoorbeeld: eenmalig Stripe tok_-kaarttoken (single-use); laag risico, zie TRECHTER-noot
+ee72564959f129bcff94d907fef2f0262dc609f9:WHOOP_API_ENDPOINTS.md:generic-api-key:1541
